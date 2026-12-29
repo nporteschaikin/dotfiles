@@ -11,6 +11,7 @@ brew "rg"
 brew "tfenv"
 brew "the_silver_searcher"
 brew "tmux"
+brew "watchman"
 brew "yarn"
 brew "zsh"
 
