@@ -107,5 +107,9 @@ end
 require('lualine').setup {
   options = {
     theme = lualine_theme,
+    -- SF Mono has no Nerd Font icons or Powerline arrows.
+    icons_enabled = false,
+    section_separators = '',
+    component_separators = '│',
   }
 }
