@@ -31,3 +31,4 @@ eval "$(nodenv init -)"
 fpath+=$HOME/.zsh/pure
 autoload -U promptinit; promptinit
 prompt pure
+export PATH="$HOME/.local/bin:$PATH"

@@ -3,7 +3,7 @@
 # `realpath` is not on macOS by default
 # https://stackoverflow.com/a/45420776
 realpath() (
-  python -c 'import os, sys; print(os.path.realpath(sys.argv[1]))' $1
+  python3 -c 'import os, sys; print(os.path.realpath(sys.argv[1]))' $1
 )
 
 DOTFILES_DIR="$(realpath $(dirname $0)/../)"

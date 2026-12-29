@@ -1,5 +1,3 @@
-tap "homebrew/cask-fonts"
-
 brew "ack"
 brew "gpg"
 brew "hub"
